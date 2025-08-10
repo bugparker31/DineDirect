@@ -52,7 +52,7 @@ export default function Home() {
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center space-x-2">
               <Utensils className="text-primary text-2xl" />
-              <h1 className="text-xl font-medium text-primary">DinePrep</h1>
+              <h1 className="text-xl font-medium text-primary">RestaurantPrep</h1>
             </div>
           </div>
         </div>
@@ -111,7 +111,7 @@ export default function Home() {
             <p className="text-gray-600 mb-6">
               {searchQuery || selectedCuisine 
                 ? "Try adjusting your search or filter criteria"
-                : "Be the first to add a restaurant to DinePrep!"}
+                : "Be the first to add a restaurant to RestaurantPrep!"}
             </p>
             <Button onClick={() => setIsModalOpen(true)}>
               <Plus className="w-4 h-4 mr-2" />
