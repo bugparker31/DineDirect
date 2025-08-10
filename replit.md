@@ -1,6 +1,11 @@
 # Overview
 
-This is a restaurant discovery application built with React, Express, and PostgreSQL. The app allows users to browse, search, and add restaurants with detailed information including cuisine type, seating style, payment methods, and bathroom locations. The application features a modern interface using shadcn/ui components and provides both in-memory storage for development and PostgreSQL database support for production.
+RestaurantPrep is a restaurant logistics application that helps diners know what to expect before they arrive. Built with React, Express, and PostgreSQL, the app provides essential dining protocol information including:
+- Seating style (hostess-seated vs. self-seating)
+- Payment method (pay at table vs. pay at register)
+- Bathroom location (back, upstairs, downstairs, or side/entrance)
+
+The app features a modern interface using shadcn/ui components with search and filtering capabilities, plus the ability to add new restaurants. Uses in-memory storage for development and PostgreSQL database support for production.
 
 # User Preferences
 
